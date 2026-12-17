@@ -1,0 +1,33 @@
+{
+  "run_id": "20261217-212725_v1",
+  "timestamp": "2026-12-17T21:27:25+00:00",
+  "prompt_version": "v1",
+  "model": "claude-sonnet-5-5",
+  "n": 50,
+  "accuracy": 0.82,
+  "correct": 32,
+  "partly_correct": 4,
+  "wrong_answer": 0,
+  "over_escalated": 4,
+  "correctly_escalated": 9,
+  "missed_escalation": 1,
+  "errors": 0,
+  "accuracy_by_type": {
+    "single": 0.767,
+    "multi": 0.9,
+    "escalate": 0.9
+  },
+  "answer_quality": 0.85,
+  "source_accuracy": 0.925,
+  "escalation_accuracy": 0.9,
+  "escalation_precision": 0.692,
+  "escalation_recall": 0.9,
+  "total_cost": 0.2626,
+  "avg_cost": 0.00525,
+  "judge_cost": 0.1093,
+  "avg_latency_s": 2.36,
+  "thresholds": {
+    "confidence": 0.7,
+    "retrieval": 0.4
+  }
+}
