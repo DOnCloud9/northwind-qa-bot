@@ -2,7 +2,7 @@
 
 A self-correcting Q&A agent for sales teams. It answers questions from a Notion help centre, shows its sources and how confident it is, sends anything uncertain to a human reviewer instead of guessing, and reuses every approved correction.
 
-**[Try the live demo](https://northwind-demo.streamlit.app/)** · **[Browse the help centre in Notion](https://simple-comfort-e70.notion.site/Northwind-Q-A-bot-439cc77f554780728f8cef443f16ab8c)** · Loom walkthrough: *coming soon*
+**[Try the live demo](https://northwind-demo.streamlit.app/)** · **[Browse the help centre in Notion](https://simple-comfort-e70.notion.site/Northwind-Q-A-bot-439cc77f554780728f8cef443f16ab8c)** · **[Watch the 1-minute walkthrough](https://www.loom.com/share/2ea3323cadab44918d12419801e8229d)**
 
 Northwind Ordering is a fictional B2B SaaS company. All articles, prices and questions are made up.
 
